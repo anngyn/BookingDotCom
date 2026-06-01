@@ -5,8 +5,8 @@
 <h1 align="center">Booking Voice AI</h1>
 
 <p align="center">
-  A hackathon demo for voice-first hotel search and reservation on Booking.com
-  using Amazon Nova Sonic, Pipecat, and Playwright.
+  Voice-first hotel search and reservation on Booking.com using Amazon Nova Sonic,
+  Pipecat, Playwright, and React.
 </p>
 
 <p align="center">
@@ -25,13 +25,13 @@ This project turns hotel booking into a voice conversation.
 
 The user speaks naturally. The assistant listens through WebRTC, understands the request with Amazon Nova Sonic, operates Booking.com in a persistent Playwright session, and shows the whole journey in a live screencast UI.
 
-It is intentionally tuned for a smooth demo:
+The current implementation focuses on a stable guided booking flow:
 - quick search and refinement in the same session
 - short spoken responses
 - visible browser automation
 - guided transition from search to reservation to form filling
 
-## Demo Highlights
+## Features
 
 <table>
   <tr>
@@ -69,6 +69,10 @@ The active demo supports:
 7. Continue to the next booking step when the user explicitly says to proceed.
 
 ## Architecture
+
+<p align="center">
+  <img src="image/architect.jpg" alt="Booking Voice AI architecture" width="820" />
+</p>
 
 ```mermaid
 flowchart LR
@@ -183,35 +187,6 @@ Open:
 
 `http://localhost:5173`
 
-## Hackathon Demo Script
-
-If you want a clean judge-facing demo, this path works well:
-
-### Search
-
-> "I want a hotel in Paris from April 15 to April 20 for 2 adults."
-
-### Refine
-
-> "Add 1 child, age 9."  
-> "Change it to 2 rooms."
-
-### Inspect
-
-> "Open the first hotel."
-
-### Reserve
-
-> "Book this hotel."
-
-### Fill form
-
-> "Full name Wilson Joy, email wilson@gmail.com, region Vietnam, phone 0123456789."
-
-### Continue
-
-> "Continue to payment."
-
 ## Endpoints
 
 ### Voice service
@@ -290,5 +265,5 @@ Smoke tests live in:
 ---
 
 <p align="center">
-  Built for a live Booking.com voice booking demo.
+  Built for a live Booking.com voice booking workflow.
 </p>
